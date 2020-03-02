@@ -1,6 +1,6 @@
 # Descripción.
-La aplicación tendrá como fin ser una aplicación completa para una tienda veterinaria, en la cual se podrá, aparte de las acciones normales dentro de una aplicación de este tipo, realizar donaciones y clases de adiestramiento.
-Las Entidades involucradas en la aplicación web.
+## La aplicación tendrá como fin ser una aplicación completa para una tienda veterinaria, en la cual se podrá, aparte de las acciones normales dentro de una aplicación de este tipo, realizar donaciones y clases de adiestramiento.
+# Las Entidades involucradas en la aplicación web.
 * Adiestrador = Nombre, Apellidos, Teléfono, Animal y Estrellas.
 * Cita = NombreMascotas (Id), NombreEspecialista (Id), TipoMascota, Fecha, Duración y Precio.
 * * CitaOperaciones = TipoOperación y CantidadPersonal.
@@ -11,7 +11,7 @@ Las Entidades involucradas en la aplicación web.
 * Monedero = Cantidad.
 
 # Historias de usuario y casos positivos y negativos.
-Usaremos diferentes tipos de colores para las clases involucradas, para así diferenciarlas mejor.
+## Usaremos diferentes tipos de colores para las clases involucradas, para así diferenciarlas mejor.
 1. Como dueño quiero poder pedir una cita de adiestramiento para poder adiestrar a mi mascota.
 * * Caso Positivo: Al darle al botón de crear cita, te muestra un formulario con todos los datos.
 * * Caso Negativo: Si se produce algún error al intentar llegar al formulario, se redirige a la página de error o si se produce algún error metiendo los datos en el formulario que te lo muestre.
@@ -73,5 +73,4 @@ Usaremos diferentes tipos de colores para las clases involucradas, para así dif
 * * Caso Positivo: En el menú de las donaciones, tener un botón donde le lleve a un formulario
 * * Caso Negativo: Redirige a la página de error.
 # Planificación de las historias de usuario para los sprints siguientes y una asignación de historias por parejas.
-![](https://drive.google.com/file/d/1e5bKe5S4wbok9WmfCz34D4c_w0Wvg5hN/view?usp=sharing)
-![](https://drive.google.com/file/d/1Zbaxvh13bJUSFJzC025kGY3bv2QNzEgx/view?usp=sharing)
+[Planificación](https://docs.google.com/spreadsheets/d/1unsKyZ-cSG_xzmKYixn_584dKffn39k3ErJEl4ZXE5I/edit?usp=sharing)
