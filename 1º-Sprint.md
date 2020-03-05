@@ -15,7 +15,7 @@
 1. Como dueño que tiene una mascota a la que quiere adiestrar quiero poder pedir una cita de adiestramiento para poder adiestrar a mi mascota.
 * * Caso Positivo: Al darle al botón de crear cita, te muestra un formulario con todos los datos.
 * * Caso Negativo: Si se produce algún error al intentar llegar al formulario, se redirige a la página de error o si se produce algún error metiendo los datos en el formulario que te lo muestre.
-2. Como veterinario que tiene que realizar una operación quiero poder pedir una cita de operaciones para operar a mi mascota.
+2. Como veterinario que tiene que realizar una operación quiero poder pedir una cita de operaciones para operar a un animal.
 * * Caso Positivo: Al darle al botón de crear cita, te muestra un formulario con todos los datos.
 * * Caso Negativo: Si se produce algún error al intentar llegar al formulario, se redirige a la página de error o si se produce algún error metiendo los datos en el formulario que te lo muestre.
 3. Como usuario que tiene dinero en su monedero quiero poder realizar una donación para donar.
@@ -45,7 +45,7 @@
 11. Como usuario que necesita ver las donaciones quiero poder listar las donaciones para poder examinarlas mejor.
 * * Caso positivo: Como usuario del sistema al pulsar el botón de listar, se muestra un listado con todas las donaciones.
 * * Caso negativo: Si se produce algún error al intentar acceder al listado, se redirige a una página de error.
-12. Como usuario que he donado  quiero poder listar las donaciones en las que he donado para poder examinarlas mejor.
+12. Como usuario que ha donado quiero poder listar las donaciones en las que he donado para poder examinarlas mejor.
 * * Caso positivo: Como usuario del sistema al pulsar el botón de listar, se muestra un listado con las donaciones en las que he participado.
 * * Caso negativo: Si se produce algún error al intentar acceder al listado, se redirige a una página de error.
 13. Como dueño que tiene una mascota de un tipo quiero poder listar por tipo de mascota en adiestramiento para poder examinarlas mejor.
