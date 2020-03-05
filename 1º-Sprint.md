@@ -7,7 +7,7 @@
 * * CitaAdiestramiento = TipoAdiestramiento.
 * Donaciones = FechaInicio, FechaFin, Causa, Objetivo, Donación y DineroRecaudado.
 * Donación = Cantidad, Usuario.
-* Veterinarios = Nombre, Apellidos, Especialidad y Experiencia.
+* Veterinarios = Nombre, Apellidos, Especialidad y Estrellas.
 * Monedero = Cantidad.
 
 # Historias de usuario y casos positivos y negativos.
