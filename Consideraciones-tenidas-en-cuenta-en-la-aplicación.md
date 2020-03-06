@@ -1,0 +1,1 @@
+1. Un usuario no puede donar mas de una vez en una causa
