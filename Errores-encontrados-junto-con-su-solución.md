@@ -6,3 +6,9 @@ Solución: Mirar el archivo _______ y poner que el usuario que sea tiene acceso
                    </c:choose>
 Solución: Dentro de un <c:choose> no puedes poner un button
 3. Error StackOverFlow, mirar si se esta llamando una funcion de forma recursiva con el this
+
+4. Cuando vas a crear una entidad en el test y esa entidad es LocalDate, LocalTime o ese tipo, debes poner siempre
+el LocalDate, LocalTime, etc .parse junto DateTimeFormatter.ofPattern para el crear y el actualizar
+
+5. En las pruebas de Editar y Mostrar, al usar Matchers.hasProperty, siempre poner en el Matchers.is el tipo que es, si es
+double, se pone el valor en double. Si es un Local lo que sea, igual que en punto 4.
