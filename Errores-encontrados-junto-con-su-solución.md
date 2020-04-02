@@ -12,3 +12,5 @@ el LocalDate, LocalTime, etc .parse junto DateTimeFormatter.ofPattern para el cr
 
 5. En las pruebas de Editar y Mostrar, al usar Matchers.hasProperty, siempre poner en el Matchers.is el tipo que es, si es
 double, se pone el valor en double. Si es un Local lo que sea, igual que en punto 4.
+
+6. Error en el test. No encuentra el modelo, y aparentemente, el test está bien. Debes mirar si en el constructor del controller estan puesto todos los servicios(final OwnerService ownerService) y llamados dentro (this.ownerService)
