@@ -15,4 +15,6 @@ double, se pone el valor en double. Si es un Local lo que sea, igual que en punt
 
 6. Error en el test. No encuentra el modelo, y aparentemente, el test está bien. Debes mirar si en el constructor del controller estan puesto todos los servicios(final OwnerService ownerService) y llamados dentro (this.ownerService)
 
+7. Fallo tonto, no poner en los By.linkTest el nombre en mayúsculas 
+
 7. Con las pruebas de UI. Debes poner que te lleve de nuevo a localhost:8080 si necesitas que te redireccione.
