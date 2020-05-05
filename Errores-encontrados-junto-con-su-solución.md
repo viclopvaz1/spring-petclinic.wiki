@@ -18,3 +18,5 @@ double, se pone el valor en double. Si es un Local lo que sea, igual que en punt
 7. Fallo tonto, no poner en los By.linkTest el nombre en mayúsculas 
 
 7. Con las pruebas de UI. Debes poner que te lleve de nuevo a localhost:8080 si necesitas que te redireccione.
+
+8. String a = collection.stream().filter(x -> x.getUsername() == username).map(x -> x.getAuthority()).findFirst().orElse(null); Error en esta línea de codigo que usabamos para coger el authorithy del usuario conectado, se tiene que cambiar el "==" por un ".equals()" para que funcione con la aplicacion con MySQL
