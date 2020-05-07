@@ -8,4 +8,4 @@ Hemos separado el grupo en parejas, tal como se nos decía en la asignatura. Las
 * Nivel hasta 6 puntos:
   * La primera pareja se encargo de las causas, las donaciones y la entidad Adiestrador.
   * La segunda pareja realizo las citas, tanto adiestramiento como operaciones, y algunas cosas de vet.
-![](https://drive.google.com/file/d/1uCkvfyaeX5tv0mo7ZNSKG_aKo9DZdn77/view?usp=sharing)
+![](https://ibb.co/xHd6FBM)
