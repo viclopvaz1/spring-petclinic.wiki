@@ -6,5 +6,5 @@ Nuestro grupo ha decidido realizar una aplicación que cumple con los siguientes
 Realización de los requisitos de cada nivel:
 Hemos separado el grupo en parejas, tal como se nos decía en la asignatura. Las parejas han quedado: Alberto y Antonio y, por otro lado, Pepe y Vicente.
 * Nivel hasta 6 puntos:
-* * La primera pareja se encargo de las causas, las donaciones y la entidad Adiestrador.
-* * La segunda pareja realizo las citas, tanto adiestramiento como operaciones, y algunas cosas de vet.
+  * La primera pareja se encargo de las causas, las donaciones y la entidad Adiestrador.
+  * La segunda pareja realizo las citas, tanto adiestramiento como operaciones, y algunas cosas de vet.
