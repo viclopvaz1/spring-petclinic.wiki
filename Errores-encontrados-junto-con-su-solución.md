@@ -22,3 +22,5 @@ double, se pone el valor en double. Si es un Local lo que sea, igual que en punt
 8. String a = collection.stream().filter(x -> x.getUsername() == username).map(x -> x.getAuthority()).findFirst().orElse(null); Error en esta línea de codigo que usabamos para coger el authorithy del usuario conectado, se tiene que cambiar el "==" por un ".equals()" para que funcione con la aplicacion con MySQL
 
 9. El usuario Owner1 suele tener bugs, probar con otros owners
+
+10. Error en travis con MySQL debido a que no encontraba algunas tablas, solucionado cambiando en el data.sql , las tablas con los nombres en mayusculas a minusculas
