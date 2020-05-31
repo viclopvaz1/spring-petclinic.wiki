@@ -14,6 +14,7 @@ Pepe y Vicente: Cita Adiestramiento, Cita Operación, Owner y Vet.
  * Alberto, Vicente y Pepe realizaron cada uno una refactorización del código de la aplicación, y Antonio ha ayudado en lo que ha podido en la realización de estos.
 
 [Historias de Usuario mas pruebas](https://ibb.co/31jTk0f)
+
 Alberto = Color Rojo
 Pepe = Color Morado
 Vicente = Color Amarillo
