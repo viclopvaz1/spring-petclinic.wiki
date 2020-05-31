@@ -22,3 +22,4 @@ Pepe = Color Morado
 Vicente = Color Amarillo
 
 # Análisis Retrospectivo:
+En este sprint, debido a que no hemos tocado mucho código, no hemos tenido ningún problema remarcable. Lo único que comentar, es que Vicente tuvo un error a la hora de usar Gatling en su ordenador de sobremesa, debido a que no tenía instalado el JDK 1.8. Por último, comentar que tuvimos que adaptar el run configuration del petclinic application, porque sino no captaba nada Glowroot.
