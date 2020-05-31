@@ -16,7 +16,9 @@ Pepe y Vicente: Cita Adiestramiento, Cita Operación, Owner y Vet.
 [Historias de Usuario mas pruebas](https://ibb.co/31jTk0f)
 
 Alberto = Color Rojo
+
 Pepe = Color Morado
+
 Vicente = Color Amarillo
 
 # Análisis Retrospectivo:
