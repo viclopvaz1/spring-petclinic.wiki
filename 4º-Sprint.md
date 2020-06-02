@@ -29,3 +29,6 @@ En este sprint, debido a que no hemos tocado mucho código, no hemos tenido ning
  * Antonio Corredera Lavado: 10 horas ayudando a su pareja en la realización de los test y ha realizado los documentos de Rendimiento y Refactorización.
  * Vicente López Vázquez: 14.5 horas implementación de las pruebas de Rendimiento, Profiling y Refactorización.
  * José Ruiz Alba: 16 horas implementación de las pruebas de Rendimiento, Profiling y Refactorización.
+
+# Esfuerzo dedicado en horas:
+ * El error con Owner1 sigue en este sprint.
