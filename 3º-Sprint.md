@@ -29,7 +29,7 @@ Cuando se ejecutó la aplicación con MySQL, aparecieron ciertos errores que hac
 2. No creaba ni actualizaba las causas y tampoco actualizaba los monederos de los usuarios. Esto se soluciono cambiando un “==” por un “.equals()”.
 3. El ordenador de Antonio se averió y por tanto tuvo que trabajar mediante la aplicación Discord en el ordenador de Alberto.
 4. Errores en la ejecución automática de las pruebas en Travis, debido a que se creaban las tablas en minúsculas y nosotros las teníamos en el data.sql algunas entidades con letras en mayúsculas, como cita_Operacion.
-5. Hemos encontrado que el usuario Owner1 no funciona adecuadamente. Hay veces que no deja entrar en las partes de la aplicación donde debería, no se le actualizaba el monedero.
+5. Hemos encontrado que el usuario Owner1 no funciona adecuadamente. Hay veces que no deja entrar en las partes de la aplicación donde debería. Se recomienda usar otro usuario, si este deja de funcionar.
 
 # Esfuerzo dedicado en horas:
  * Alberto Cordón Arévalo: 20 horas implementación de todas las historias de usuarios que tenia asignadas, junto a sus pruebas de Integración, E2E y UI.
