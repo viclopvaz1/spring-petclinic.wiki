@@ -32,10 +32,11 @@ El test positivo de crear una nueva donación no funciona, porque al buscar una 
 
 Como nuestro grupo se compone de 4 personas, se han podido crear las parejas sin ningún problema y pensamos que ha sido bastante beneficioso, ya que, por ejemplo, la pareja formada por Pepe y Vicente han estado desarrollando todo lo relacionado con citas y si alguno tenía alguna duda, podía comentarla con el otro debido a que la implementación era bastante parecida.
 
- ** Alberto Cordón Arévalo: 26 horas implementación de todas las historias de usuarios que tenia asignadas, junto a sus test.
- ** Antonio Corredera Lavado: 26.3 horas implementación de todas las historias de usuarios que tenia asignadas, junto a sus test.
- ** Vicente López Vázquez: 20.1 horas implementación de las historias de usuarios que tenia asignadas para ese Sprint, junto a sus test.
- ** José Ruiz Alba: 20.2 horas implementación de las historias de usuarios que tenia asignadas para ese Sprint, junto a sus test.
+* Esfuerzo dedicado en horas:
+ * Alberto Cordón Arévalo: 26 horas implementación de todas las historias de usuarios que tenia asignadas, junto a sus test.
+ * Antonio Corredera Lavado: 26.3 horas implementación de todas las historias de usuarios que tenia asignadas, junto a sus test.
+ * Vicente López Vázquez: 20.1 horas implementación de las historias de usuarios que tenia asignadas para ese Sprint, junto a sus test.
+ * José Ruiz Alba: 20.2 horas implementación de las historias de usuarios que tenia asignadas para ese Sprint, junto a sus test.
 
 # Errores:
 Todos los errores encontrados se han plasmado en otra página de la wiki llamada “Errores encontrados junto con su solución”, junto con su solución.
