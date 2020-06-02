@@ -75,7 +75,7 @@
 # Planificación de las historias de usuario para los sprints siguientes y una asignación de historias por parejas.
 [Planificación](https://docs.google.com/spreadsheets/d/1unsKyZ-cSG_xzmKYixn_584dKffn39k3ErJEl4ZXE5I/edit?usp=sharing)
 
-#Esfuerzo dedicado en horas:
+# Esfuerzo dedicado en horas:
  * Alberto Cordón Arévalo: 15.4 horas implementación entidades relacionadas con la ayuda de su pareja.
  * Antonio Corredera Lavado: 16 horas implementación entidades relacionadas con la ayuda de su pareja.
  * Vicente López Vázquez: 15.8 horas implementación entidades relacionadas con la ayuda de su pareja.
