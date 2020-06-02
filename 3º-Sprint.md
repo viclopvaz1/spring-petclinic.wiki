@@ -31,5 +31,11 @@ Cuando se ejecutó la aplicación con MySQL, aparecieron ciertos errores que hac
 4. Errores en la ejecución automática de las pruebas en Travis, debido a que se creaban las tablas en minúsculas y nosotros las teníamos en el data.sql algunas entidades con letras en mayúsculas, como cita_Operacion.
 5. Hemos encontrado que el usuario Owner1 no funciona adecuadamente. Hay veces que no deja entrar en las partes de la aplicación donde debería, no se le actualizaba el monedero.
 
+# Esfuerzo dedicado en horas:
+ * Alberto Cordón Arévalo: 20 horas implementación de todas las historias de usuarios que tenia asignadas, junto a sus test.
+ * Antonio Corredera Lavado: 21 horas implementación de todas las historias de usuarios que tenia asignadas, junto a sus test.
+ * Vicente López Vázquez: 26.4 horas implementación de las historias de usuarios que tenia asignadas para ese Sprint, junto a sus test.
+ * José Ruiz Alba: 26.3 horas implementación de las historias de usuarios que tenia asignadas para ese Sprint, junto a sus test.
+
 Errores:
 Todos los errores encontrados se han plasmado en otra página de la wiki llamada “Errores encontrados junto con su solución”, junto con su solución.
