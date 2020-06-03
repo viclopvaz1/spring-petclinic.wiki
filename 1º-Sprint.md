@@ -72,7 +72,7 @@
 20. Como usuario que tiene una idea para una causa quiero que se pueda sugerir donaciones para diferentes causas.
  * Caso Positivo: En el menú de las donaciones, tener un botón donde le lleve a un formulario
  * Caso Negativo: Redirige a la página de error.
-# Planificación de las historias de usuario para los sprints siguientes y una asignación de historias por parejas.
+# Planificación de las historias de usuario para los sprints siguientes y una asignación de historias por parejas (En esta hoja de cálculo se encuentra ya actualizada con lo del último sprint, por si se quiere ver cambios en las historias de usuario).
 [Planificación](https://docs.google.com/spreadsheets/d/1unsKyZ-cSG_xzmKYixn_584dKffn39k3ErJEl4ZXE5I/edit?usp=sharing)
 
 # Esfuerzo dedicado en horas:
