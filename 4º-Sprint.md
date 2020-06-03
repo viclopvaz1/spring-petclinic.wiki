@@ -30,5 +30,5 @@ En este sprint, debido a que no hemos tocado mucho código, no hemos tenido ning
  * Vicente López Vázquez: 14.5 horas implementación de las pruebas de Rendimiento, Profiling y Refactorización.
  * José Ruiz Alba: 16 horas implementación de las pruebas de Rendimiento, Profiling y Refactorización.
 
-# Esfuerzo dedicado en horas:
+# Errores:
  * El error con Owner1 sigue en este sprint.
